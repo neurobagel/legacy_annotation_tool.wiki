@@ -15,3 +15,13 @@ Then we would use these as:
 - `<mycomponent1></mycomponent1>` and 
 - `<nav-mycomponent2></nav-mycomponent2>`, but also:
 - `<nav-mycomponent3></nav-mycomponent3>` because if the subdir is already part of the component name, it is not added twice.
+
+We could also use the components without their subdir name if we register them globally in `nuxt.config.js`:
+```
+components: {
+  dirs: [
+    '~/components',
+    '~/components/nav'
+  ]
+}
+```
