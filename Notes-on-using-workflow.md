@@ -10,6 +10,12 @@ Let's keep a loose list of things we notice while working on the issues:
 - there are a ton of issues in the main project, it is hard to prioritize and keep an overview
 - we could use labels more extensively to bring order to this chaos. But then we need to sync the labels across repos (maybe via GH API?)
 
+**Ideas**:
+
+- keep only high-level issues in the project, and then split them up into smaller items when work becomes more clear or begins.
+this, so that the backlog isn't hopelessly cluttered with items of very different significance
+- only assign issues to the top level projects / roadmap when they reach a certain level of priority. The "Icebox" column is probably a sign that we aren't doing this well - those issues should just not be part of the project
+- start using epics again. we can just use task-lists and tagging: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-task-lists#about-issue-task-lists. Then we could organize work with the epics and only go to the tasks themselves when work happens.
 
 **Kanban Notes**
 
