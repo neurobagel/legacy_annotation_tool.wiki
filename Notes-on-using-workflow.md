@@ -15,6 +15,7 @@ Let's keep a loose list of things we notice while working on the issues:
 
 - keep only high-level issues in the project, and then split them up into smaller items when work becomes more clear or begins.
 this, so that the backlog isn't hopelessly cluttered with items of very different significance
+- use the filter functions more on the board to organize and declutter. Big issues could have their own label or title class
 - only assign issues to the top level projects / roadmap when they reach a certain level of priority. The "Icebox" column is probably a sign that we aren't doing this well - those issues should just not be part of the project
 - start using epics again. we can just use task-lists and tagging: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-task-lists#about-issue-task-lists. Then we could organize work with the epics and only go to the tasks themselves when work happens.
 
