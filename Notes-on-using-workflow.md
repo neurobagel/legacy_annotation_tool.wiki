@@ -2,7 +2,7 @@ Let's keep a loose list of things we notice while working on the issues:
 
 **Good**:
 
-
+- feels less stressful than a sprint because you don't have a long list of things looming behind you
 
 **Improve**:
 
