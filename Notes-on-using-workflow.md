@@ -1,5 +1,11 @@
 Let's keep a loose list of things we notice while working on the issues:
 
+**Ideas**:
+- I need a status for when I am waiting on something to complete my ticket, so that I can work on another one in the meatime
+
+
+## Week 1
+
 **Good**:
 
 - feels less stressful than a sprint because you don't have a long list of things looming behind you
