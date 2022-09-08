@@ -4,6 +4,8 @@ Let's keep a loose list of things we notice while working on the issues:
 - I need a status for when I am waiting on something to complete my ticket, so that I can work on another one in the meantime
 - when I use the "Next" column to park new tasks that are shedding of the thing I am currently working on, and then i start working on one of the "Next" tasks, what status does it get? Also "Doing"?
 - is there any way for us to know or see when the status of an issue has changed, or how long an issue has been sitting in a particular column?
+  - doesn't seem to be something the interface tells you. But what we will do is: when you start working on it, you just comment briefly under it to say that you start working on it. 
+
 
 
 ## Week 1
